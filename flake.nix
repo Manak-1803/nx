@@ -32,6 +32,16 @@
       inputs.home-manager.follows = "home-manager";
     };
 
+    lmstudio = {
+      url = "github:Daaboulex/lmstudio-nix";
+      inputs = {
+        flake-parts.follows = "flake-parts";
+        git-hooks.follows = "git-hooks-nix";
+        home-manager.follows = "home-manager";
+        nixpkgs.follows = "nixpkgs";
+      };
+    };
+
     nixvirt = {
       url = "https://flakehub.com/f/AshleyYakeley/NixVirt/0.6.0";
       inputs.nixpkgs.follows = "nixpkgs";
