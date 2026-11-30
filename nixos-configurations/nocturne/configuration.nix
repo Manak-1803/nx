@@ -22,6 +22,7 @@
       sudo.enable = true;
       system.enable = true;
       systemd-boot.enable = true;
+      vscode.enable = true;
       virt-manager.enable = true;
 
       nh.flakePath = "/home/cain/Projects/nx";

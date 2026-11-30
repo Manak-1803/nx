@@ -16,6 +16,7 @@
           cloudflare-warp = disabled;
           gnome = disabled;
           steam = disabled;
+          vscode = disabled;
           virt-manager = disabled;
 
           audio = disabled;
