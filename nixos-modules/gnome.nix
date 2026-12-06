@@ -59,7 +59,10 @@
 
         home-manager.sharedModules = [
           ({ config, ... }: {
-            rsnxmcst.impermanence.directories = [ "${config.xdg.configHome}/dconf" ];
+            rsnxmcst.impermanence = {
+              directories = [ "${config.xdg.configHome}/dconf" ];
+              files = [ "${config.xdg.configHome}/monitor.xml" ];
+            };
           })
         ];
       };
