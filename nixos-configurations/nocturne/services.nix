@@ -5,6 +5,7 @@
       atuin-server.enable = true;
       cryptdrives.enable = true;
       dbgate.enable = true;
+      forgejo.enable = true;
       local-proxy.enable = true;
       jellyfin.enable = true;
       newt.enable = true;
@@ -24,6 +25,7 @@
 
       local-proxy.services = {
         "dbgate.local" = "10.18.63.193:3000";
+        "forgejo.local" = "10.18.219.167:3000";
         "jellyfin.local" = "10.18.197.89:8096";
       };
 

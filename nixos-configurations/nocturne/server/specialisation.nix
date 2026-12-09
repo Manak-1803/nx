@@ -31,6 +31,7 @@
             prismlauncher = disabled;
             rayburst = disabled;
             spotify = disabled;
+            telegram = disabled;
             zen-browser = disabled;
           };
         };
